@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manual Interactivo de HTML</title>
+    <style>
+        :root {
+            --primary: #2c3e50;
+            --accent: #e67e22;
+            --bg: #f4f7f6;
+            --code-bg: #272822;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--primary);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background: var(--primary);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+        .container {
+            max-width: 900px;
+            margin: 20px auto;
+            background: white;
+            padding: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            border-radius: 8px;
+        }
+        h2 {
+            border-left: 5px solid var(--accent);
+            padding-left: 15px;
+            margin-top: 40px;
+            color: var(--primary);
+        }
+        p {
+            margin-bottom: 20px;
+        }
+        pre {
+            background: var(--code-bg);
+            color: #f8f8f2;
+            padding: 20px;
+            border-radius: 5px;
+            overflow-x: auto;
+            font-size: 0.9em;
+        }
+        code {
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .demo-box {
+            border: 2px dashed #ccc;
+            padding: 20px;
+            margin-top: 10px;
+            background: #fffdfa;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            font-size: 0.8em;
+            color: #7f8c8d;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Guía Fundamental de HTML</h1>
+    <p>Aprende la estructura de la web paso a paso</p>
+</header>
+
+<div class="container">
+
+    <section>
+        <h2>1. El Documento Base</h2>
+        <p>Todo proyecto web comienza con una estructura obligatoria. Esta le indica al navegador qué versión de HTML estamos usando y dónde comienza el contenido real.</p>
+        <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="es"&gt;
+&lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Título de la Pestaña&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;!-- Aquí va el contenido visible --&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>2. Jerarquía de Títulos</h2>
+        <p>HTML utiliza seis niveles de encabezados para organizar la importancia de la información. El <code>&lt;h1&gt;</code> es el título principal y solo debería haber uno por página.</p>
+        <pre><code>&lt;h1&gt;Título Nivel 1&lt;/h1&gt;
+&lt;h2&gt;Subtítulo Nivel 2&lt;/h2&gt;
+&lt;h3&gt;Sección Nivel 3&lt;/h3&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>3. Enlaces e Imágenes (Atributos)</h2>
+        <p>Las etiquetas pueden tener atributos para ampliar su funcionalidad. Por ejemplo, <code>href</code> indica el destino de un enlace y <code>src</code> la ruta de una imagen.</p>
+        <pre><code>&lt;a href="https://ejemplo.com"&gt;Visitar enlace&lt;/a&gt;
+&lt;img src="imagen.jpg" alt="Descripción de la imagen"&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>4. Listas de Información</h2>
+        <p>Existen listas desordenadas (con puntos) y ordenadas (numeradas). Son fundamentales para organizar menús y datos agrupados.</p>
+        <pre><code>&lt;ul&gt;
+    &lt;li&gt;Elemento con viñeta&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;ol&gt;
+    &lt;li&gt;Primer paso numerado&lt;/li&gt;
+&lt;/ol&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>5. El Contenedor Universal (DIV)</h2>
+        <p>La etiqueta <code>&lt;div&gt;</code> no tiene un significado visual por sí sola, pero sirve como una caja para agrupar otros elementos y aplicarles diseños específicos.</p>
+        <pre><code>&lt;div class="contenedor"&gt;
+    &lt;p&gt;Este texto está dentro de una caja separada.&lt;/p&gt;
+&lt;/div&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>6. Formularios de Interacción</h2>
+        <p>Permiten que el usuario envíe datos. Usamos <code>&lt;input&gt;</code> para crear campos de texto y botones.</p>
+        <pre><code>&lt;form&gt;
+    &lt;input type="text" placeholder="Escribe tu nombre"&gt;
+    &lt;button type="submit"&gt;Enviar Datos&lt;/button&gt;
+&lt;/form&gt;</code></pre>
+    </section>
+
+</div>
+
+<footer>
+    <p>Página creada para fines educativos sobre el funcionamiento de HTML5.</p>
+</footer>
+
+</body>
+</html>
