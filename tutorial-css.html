@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Completa de CSS</title>
+    <link rel="stylesheet" href="estilos.css">
+
+</head>
+<body>
+
+<nav>
+    <a href="index.html">Tutorial de HTML</a>
+    <a href="tutorial-css.html" class="active">Tutorial CSS</a>
+</nav>
+
+<main>
+    <h1>Guía de Implementación: CSS</h1>
+
+    <section>
+        <h2>1. Métodos de Integración</h2>
+        <p>Existen tres formas de aplicar estilos, cada una con un propósito distinto:</p>
+        <ul>
+            <li><span class="punto-clave">Externo:</span> El más eficiente. Se usa un archivo independiente <code>.css</code>.</li>
+            <li><span class="punto-clave">Interno:</span> Útil para estilos únicos de una página, usando <span class="tag-info">&lt;style&gt;</span>.</li>
+            <li><span class="punto-clave">En línea:</span> Aplicado directamente con el atributo <code>style</code>.</li>
+        </ul>
+        <pre><code>
+            &lt;!-- Método Profesional --&gt;
+            &lt;link rel="stylesheet" href="estilos.css"&gt;</code></pre>
+    </section>
+
+    <section>
+        <h2>2. Estructura de una Regla</h2>
+        <p>Se compone de un <span class="punto-clave">Selector</span>, una <span class="punto-clave">Propiedad</span> y un <span class="punto-clave">Valor</span>.</p>
+        <pre><code>
+            selector {
+                propiedad: valor;
+                     }
+                    </code></pre>
+    </section>
+
+    <section>
+        <h2>3. Selectores y Prioridades</h2>
+        <p>La jerarquía determina qué estilo gana cuando hay conflicto:</p>
+        <pre><code>
+        /* Clase: Reutilizable */
+
+            .btn { color: white; }
+
+        /* ID: Único */
+
+            #header-principal { background: black; }</code></pre>
+    </section>
+
+    <section>
+        <h2>4. El Modelo de Caja (Box Model)</h2>
+        <p>Define cómo se calcula el espacio de los elementos:</p>
+        <pre><code>
+            .caja {
+                    padding: 20px;   /* Espacio interno */
+                    border: 1px solid; /* Borde */
+                    margin: 10px;    /* Espacio externo */
+}</code></pre>
+    </section>
+    
+</main>
+
+</body>
+</html>

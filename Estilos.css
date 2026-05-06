@@ -1,0 +1,150 @@
+/* Variables Globales - Centralizamos colores para cambios rápidos */
+:root {
+    --primary: #2c3e50;    /* Azul oscuro profesional */
+    --secondary: #2980b9;  /* Azul brillante para acentos */
+    --accent: #e67e22;     /* Naranja para resaltar puntos clave */
+    --bg: #f4f7f6;         /* Gris muy claro para el fondo */
+    --code-bg: #1e1e1e;    /* Fondo oscuro tipo terminal */
+    --text-color: #333;
+    --white: #ffffff;
+}
+
+/* Estilos Base */
+body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    line-height: 1.6;
+    color: var(--text-color);
+    background-color: var(--bg);
+    margin: 0;
+    padding: 0;
+}
+
+/* Navegación - Combinación de los 3 códigos */
+nav {
+    background: #333;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+}
+
+nav a {
+    color: #bbb;
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 0.9em;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--white);
+    background: #444;
+}
+
+nav a.active {
+    color: var(--white);
+    border-bottom: 3px solid var(--secondary);
+}
+
+/* Encabezados y Contenedores */
+header {
+    background: var(--primary);
+    color: var(--white);
+    padding: 3rem 1rem;
+    text-align: center;
+}
+
+.container, main {
+    max-width: 900px;
+    margin: 40px auto;
+    background: var(--white);
+    padding: 40px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+}
+
+h1 { 
+    color: var(--primary); 
+    margin-bottom: 10px;
+}
+
+h2 { 
+    border-left: 5px solid var(--accent);
+    padding-left: 15px;
+    margin-top: 40px;
+    color: black; 
+}
+
+h3 {
+    color: black;
+}
+
+/* Bloques de Código - Estilo Terminal Profesional */
+pre {
+    background: var(--code-bg);
+    color: #dcdcdc;
+    padding: 20px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-size: 0.9em;
+    border-left: 5px solid var(--secondary);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+}
+
+code {
+    font-family: 'Fira Code', 'Consolas', monospace;
+}
+
+/* Elementos Especiales e Interacción */
+.tag-info { 
+    background: #e8f4fd; 
+    color: var(--secondary); 
+    padding: 2px 6px; 
+    border-radius: 4px; 
+    font-weight: bold; 
+}
+
+.punto-clave { 
+    font-weight: bold; 
+    color: black; 
+}
+
+form {
+    border: 1px solid #eee;
+    padding: 20px;
+    border-radius: 8px;
+    background: #fafafa;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background: var(--secondary);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    background: var(--primary);
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px;
+    font-size: 0.85em;
+    color: #7f8c8d;
+}

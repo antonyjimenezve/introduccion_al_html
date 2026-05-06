@@ -4,70 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Manual Interactivo de HTML</title>
-    <style>
-        :root {
-            --primary: #2c3e50;
-            --accent: #e67e22;
-            --bg: #f4f7f6;
-            --code-bg: #272822;
-        }
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            line-height: 1.6;
-            color: var(--primary);
-            background-color: var(--bg);
-            margin: 0;
-            padding: 0;
-        }
-        header {
-            background: var(--primary);
-            color: white;
-            padding: 2rem 1rem;
-            text-align: center;
-        }
-        .container {
-            max-width: 900px;
-            margin: 20px auto;
-            background: white;
-            padding: 40px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-            border-radius: 8px;
-        }
-        h2 {
-            border-left: 5px solid var(--accent);
-            padding-left: 15px;
-            margin-top: 40px;
-            color: var(--primary);
-        }
-        p {
-            margin-bottom: 20px;
-        }
-        pre {
-            background: var(--code-bg);
-            color: #f8f8f2;
-            padding: 20px;
-            border-radius: 5px;
-            overflow-x: auto;
-            font-size: 0.9em;
-        }
-        code {
-            font-family: 'Courier New', Courier, monospace;
-        }
-        .demo-box {
-            border: 2px dashed #ccc;
-            padding: 20px;
-            margin-top: 10px;
-            background: #fffdfa;
-        }
-        footer {
-            text-align: center;
-            padding: 20px;
-            font-size: 0.8em;
-            color: #7f8c8d;
-        }
-    </style>
+    <link rel="stylesheet" href="estilos.css">   
 </head>
 <body>
+
+    <nav style="background: #333; padding: 15px;">
+    <a href="index.html" style="color: white; margin-right: 20px; text-decoration: none; font-weight: bold;">Tutorial de HTML</a>
+    <a href="tutorial-css.html" style="color: white; text-decoration: none;">Tutorial CSS</a>
+</nav>
+
+<!-- Aquí sigue el resto de tu contenido original de INDEX -->
+<h1>Bienvenido a mi Proyecto Web</h1>
+<p>Esta es la página principal donde explicamos la estructura base de HTML.</p>
+
 
 <header>
     <h1>Guía Fundamental de HTML</h1>
@@ -78,63 +27,244 @@
 
     <section>
         <h2>1. El Documento Base</h2>
-        <p>Todo proyecto web comienza con una estructura obligatoria. Esta le indica al navegador qué versión de HTML estamos usando y dónde comienza el contenido real.</p>
-        <pre><code>&lt;!DOCTYPE html&gt;
-&lt;html lang="es"&gt;
-&lt;head&gt;
-    &lt;meta charset="UTF-8"&gt;
-    &lt;title&gt;Título de la Pestaña&lt;/title&gt;
-&lt;/head&gt;
-&lt;body&gt;
-    &lt;!-- Aquí va el contenido visible --&gt;
-&lt;/body&gt;
-&lt;/html&gt;</code></pre>
+        <p>Todo proyecto web comienza con una estructura obligatoria. Esta le indica al navegador qué versión de HTML estamos usando y dónde comienza el contenido real. Esta estructura asegura que los navegadores web interpreten correctamente el código y rendericen el sitio de manera consistente.</p>
+            <pre><code>
+                Ejemplo de Documento Base:.
+
+                &lt;!DOCTYPE html&gt;
+                &lt;html lang="es"&gt;
+                &lt;head&gt;
+                &lt;meta charset="UTF-8"&gt;
+                &lt;title&gt;Título de la Pestaña&lt;/title&gt;
+                &lt;/head&gt;
+                &lt;body&gt;
+                &lt;!-- Aquí va el contenido visible --&gt;
+                &lt;/body&gt;
+                &lt;/html&gt;
+             </code></pre>
+        <p> 
+            <h3>Desglose de los elementos clave:</h3>
+            <strong>&lt;!DOCTYPE html&gt;:</strong> Esta etiqueta es la primera línea y le indica al navegador que el documento es un archivo HTML5. <br>
+            <strong>&lt;html lang="es"&gt;:</strong> Es el elemento raíz que envuelve todo el contenido; el atributo lang define el idioma para mejorar la accesibilidad y el SEO. <br>
+            <strong>&lt;head&gt;:</strong> Contiene metadatos no visibles, fundamentales para el navegador y motores de búsqueda. <br>
+            <strong>&lt;meta charset="UTF-8"&gt;:</strong> Define la codificación para mostrar correctamente tildes y caracteres especiales. <br>
+            <strong>&lt;meta name="viewport" ...&gt;:</strong> Es crucial para la adaptabilidad móvil o diseño responsivo. <br>
+            <strong>&lt;title&gt;:</strong> Define el título que aparece en la pestaña del navegador. <br>
+            <strong>&lt;body&gt;:</strong> Contiene todo lo que es visible para el usuario, como textos e imágenes.<br>
+        </p>
     </section>
 
     <section>
         <h2>2. Jerarquía de Títulos</h2>
-        <p>HTML utiliza seis niveles de encabezados para organizar la importancia de la información. El <code>&lt;h1&gt;</code> es el título principal y solo debería haber uno por página.</p>
-        <pre><code>&lt;h1&gt;Título Nivel 1&lt;/h1&gt;
-&lt;h2&gt;Subtítulo Nivel 2&lt;/h2&gt;
-&lt;h3&gt;Sección Nivel 3&lt;/h3&gt;</code></pre>
-    </section>
+        <p>HTML utiliza seis niveles de encabezados para organizar la importancia de la información. El <code>&lt;h1&gt;</code> es el título principal y solo debería haber uno por página. La jerarquía de títulos es vital tanto para el orden visual como para que Google entienda de qué trata tu página. Aquí tienes cómo estructurarlos correctamente en HTML</p>
+        <pre><code>
+            Ejemplo de Jerarquía de Títulos:
+
+            &lt;h1&gt;Título Nivel 1&lt;/h1&gt;
+            &lt;h2&gt;Subtítulo Nivel 2&lt;/h2&gt;
+            &lt;h3&gt;Sección Nivel 3&lt;/h3&gt;
+            &lt;h4&gt;Título Nivel 4&lt;/h4&gt;
+            &lt;h5&gt;Subtítulo Nivel 5&lt;/h5&gt;
+            &lt;h6&gt;Sección Nivel 6&lt;/h6&gt;
+        </code></pre>
+
+        <h3>Ejemplos:</h3>
+
+    <h1>Título Principal (El más importante)</h1>
+    <h2>Subtítulo de sección</h2>
+    <h3>Subtítulo de subsección</h3>
+    <h4>Encabezado de menor nivel</h4>
+    <h5>Encabezado casi específico</h5>
+    <h6>El nivel de detalle más bajo</h6>
+
+     <h3>Reglas de oro para SEO y Accesibilidad:</h3>
+        
+     
+        <strong> El 1 es único:</strong> Solo usa un &lt;h1&gt; por página. Piensa en él como el título de un libro; solo hay uno en la portada. <br>
+        <strong>No te saltes niveles:</strong> No pases de un  &lt;h1&gt; a un  &lt;h3&gt; directamente. Mantén el orden lógico ( &lt;h1&gt; > &lt;h2&gt; > &lt;h3&gt;) para que los lectores de pantalla no se confundan. <br>
+        <strong>Semántica sobre diseño:</strong> No elijas un encabezado solo porque te gusta el tamaño de su letra; para eso se usa CSS. Usa la etiqueta según la importancia del contenido.    
+        </section>
 
     <section>
         <h2>3. Enlaces e Imágenes (Atributos)</h2>
-        <p>Las etiquetas pueden tener atributos para ampliar su funcionalidad. Por ejemplo, <code>href</code> indica el destino de un enlace y <code>src</code> la ruta de una imagen.</p>
+
+    
+    <!-- Explicación de Enlaces -->
+    <p>
+        Para navegar entre páginas usamos la etiqueta <strong>&lt;a&gt;</strong>. 
+        Su atributo clave es <code>href</code>, que define la dirección de destino.
+    </p>
+    <a href="https://ejemplo.com" target="_blank">Visitar enlace Ejemplo.com</a>
+
+   
+    <!-- Explicación de Imágenes -->
+    <p>
+        Para mostrar imágenes usamos <strong>&lt;img&gt;</strong>. 
+        Necesita el atributo <code>src</code> (la fuente) y el atributo <code>alt</code> 
+        (texto alternativo para accesibilidad y SEO).
+    </p>
+    <img src="https://placeholder.com" alt="Descripción clara de la imagen" width="150">
+        
+
         <pre><code>&lt;a href="https://ejemplo.com"&gt;Visitar enlace&lt;/a&gt;
 &lt;img src="imagen.jpg" alt="Descripción de la imagen"&gt;</code></pre>
     </section>
 
     <section>
         <h2>4. Listas de Información</h2>
-        <p>Existen listas desordenadas (con puntos) y ordenadas (numeradas). Son fundamentales para organizar menús y datos agrupados.</p>
-        <pre><code>&lt;ul&gt;
-    &lt;li&gt;Elemento con viñeta&lt;/li&gt;
-&lt;/ul&gt;
+        <p>Existen listas desordenadas (con puntos) y ordenadas (numeradas). Son fundamentales para organizar menús y datos agrupados. Las listas en HTML no solo sirven para enumerar objetos; son el estándar técnico para construir menús de navegación, barras laterales y pies de página, ya que le dicen al navegador que un grupo de elementos están relacionados entre sí.</p>
 
-&lt;ol&gt;
-    &lt;li&gt;Primer paso numerado&lt;/li&gt;
-&lt;/ol&gt;</code></pre>
+        <h3>  1. Listas Desordenadas (&lt;ul&gt;)</h3>
+     <P> Se usan cuando el orden de los elementos no altera el sentido de la información. Por defecto, el navegador les pone un "punto" o viñeta (bullet).</P>
+
+    <ul>
+    <li>Inicio</li>
+    <li>Servicios</li>
+    <li>Contacto</li>
+    </ul>
+<pre><code>
+    Ejemplo de Lista desordenada: 
+    &lt;ul&gt;
+    &lt;li&gt;Inicio&lt;/li&gt;
+    &lt;li&gt;Servicios&lt;/li&gt;
+    &lt;li&gt;Contacto&lt;/li&gt;
+    &lt;/ul&gt;
+</code></pre>
+
+     <h3>2. Listas Ordenadas (&lt;ol&gt;)</h3> 
+        <p>Se utilizan cuando el orden es esencial, como en una receta, un ranking o un paso a paso. El navegador las numera automáticamente. 
+            Etiqueta raíz: &lt;ol&gt; (Ordered List).Etiqueta de ítem: &lt;li&gt; (List Item).</p>
+
+    <ol>
+    <li>Abrir el editor de código.</li>
+    <li>Escribir la estructura base de HTML.</li>
+    <li>Guardar el archivo como index.html.</li>
+    </ol>
+
     </section>
 
+    <pre><code>     
+        Ejemplo de Lista Ordenada: 
+    &lt;ol&gt;
+    &lt;li&gt;Abrir el editor de código.&lt;/li&gt;
+    &lt;li>Escribir la estructura base de HTML.&lt;/li&gt;
+    &lt;li&gt;Guardar el archivo como index.html.&lt;/li&gt;
+    &lt;/ol&gt;
+</code></pre>
+
+<section>
+    <h3>¿Por qué son importantes las listas?</h3>
+    
+    <ul>
+        <li>
+            <strong>Semántica:</strong> 
+            Ayudan a los lectores de pantalla a identificar grupos de elementos y avisar al usuario cuántos ítems existen, mejorando la accesibilidad.
+        </li>
+        <li>
+            <strong>Uso en Menús:</strong> 
+            Son la base de las barras de navegación profesionales. Mediante CSS (usando <code>list-style: none;</code>), se eliminan los puntos para crear diseños horizontales o botones.
+        </li>
+        <li>
+            <strong>Anidación:</strong> 
+            Permiten jerarquizar información compleja, como crear submenús o categorías dentro de otras categorías, insertando una lista dentro de un elemento <code>&lt;li&gt;</code>.
+        </li>
+    </ul>
+</section>
+
+
     <section>
-        <h2>5. El Contenedor Universal (DIV)</h2>
-        <p>La etiqueta <code>&lt;div&gt;</code> no tiene un significado visual por sí sola, pero sirve como una caja para agrupar otros elementos y aplicarles diseños específicos.</p>
-        <pre><code>&lt;div class="contenedor"&gt;
-    &lt;p&gt;Este texto está dentro de una caja separada.&lt;/p&gt;
-&lt;/div&gt;</code></pre>
+    <article>
+    <h2>5. El Contenedor Universal (&lt;div&gt;)</h2>
+    
+    <p>
+        La etiqueta <strong>&lt;div&gt;</strong> (del inglés <em>division</em>) es un elemento de bloque que no tiene un significado semántico ni visual por sí mismo. Su función principal es actuar como una <strong>caja contenedora</strong> para agrupar otros elementos.
+    </p>
+
+    <div style="background-color: #f4f4f4; padding: 15px; border-left: 5px solid #333; margin: 10px 0;">
+        <strong>Importancia en el desarrollo:</strong>
+        <ul>
+            <li><strong>Organización:</strong> Permite estructurar el diseño dividiendo la página en secciones (columnas, bloques, grupos).</li>
+            <li><strong>Control de Estilos:</strong> Es el elemento base para aplicar <em>Flexbox</em> o <em>Grid</em> en CSS.</li>
+            <li><strong>Manipulación:</strong> Facilita seleccionar un grupo entero de elementos desde JavaScript para añadir interactividad.</li>
+        </ul>
+    </div>
+
+    <p>
+        <em>Nota:</em> Aunque es muy versátil, se recomienda usar etiquetas semánticas (como <code>&lt;section&gt;</code> o <code>&lt;nav&gt;</code>) antes que un <code>&lt;div&gt;</code> siempre que el contenido tenga un propósito claro.
+    </p>
+</article>
+
+        <pre><code>
+        Contenedor Universal (<div>)
+
+        &lt;div class="contenedor"&gt;
+        &lt;p&gt;Este texto está dentro de una caja separada.&lt;/p&gt;
+        &lt;/div&gt;
+        </code></pre>
     </section>
 
     <section>
         <h2>6. Formularios de Interacción</h2>
-        <p>Permiten que el usuario envíe datos. Usamos <code>&lt;input&gt;</code> para crear campos de texto y botones.</p>
-        <pre><code>&lt;form&gt;
-    &lt;input type="text" placeholder="Escribe tu nombre"&gt;
-    &lt;button type="submit"&gt;Enviar Datos&lt;/button&gt;
-&lt;/form&gt;</code></pre>
-    </section>
+        <p>Permiten que el usuario envíe datos. Usamos <code>&lt;input&gt;</code> para crear campos de texto y <code>&lt;button&gt;</code>zbotones.</p>
 
+        <section>
+    <h2>6. Formularios de Interacción</h2>
+   
+      <p>
+        Los formularios son el puente entre el usuario y el servidor. Permiten capturar datos, procesar registros y realizar búsquedas. La etiqueta principal es <strong>&lt;form&gt;</strong>, la cual actúa como un contenedor para los distintos tipos de entrada de datos.
+    </p>
+
+    <!-- Ejemplo de Formulario Básico -->
+    <form action="#" method="post" style="border: 1px solid #ccc; padding: 15px; border-radius: 8px;">
+        <div style="margin-bottom: 10px;">
+            <label for="nombre">Nombre:</label><br>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre">
+        </div>
+
+        <div style="margin-bottom: 10px;">
+            <label for="correo">Correo Electrónico:</label><br>
+            <input type="email" id="correo" name="correo" required>
+        </div>
+
+        <button type="submit">Enviar Información</button>
+    </form>
+
+    <ul style="margin-top: 15px;">
+        <li><strong>&lt;input&gt;:</strong> Versátil, permite capturar texto, fechas, contraseñas o archivos.</li>
+        <li><strong>&lt;label&gt;:</strong> Mejora la accesibilidad vinculando el texto con su campo correspondiente.</li>
+        <li><strong>Atributo <code>required</code>:</strong> Valida que el campo no se envíe vacío de forma automática.</li>
+    </ul>
+</section>
+
+
+     <section>
+   
+   <pre><code>
+    &lt;form action="/procesar-datos" method="POST"&gt;
+        &lt;!-- Campo de texto estándar --&gt;
+        &lt;label&gt;Nombre:&lt;/label&gt;
+        &lt;input type="text" placeholder="Escribe tu nombre"&gt;
+
+        &lt;!-- Campo especializado para correo --&gt;
+        &lt;label&gt;Correo Electronico:&lt;/label&gt;
+        &lt;input type="email" placeholder="correo@ejemplo.com" required&gt;
+
+        &lt;!-- Botón de envío --&gt;
+        &lt;button type="submit"&gt;Enviar información&lt;/button&gt;
+    &lt;/form&gt;
+</code></pre>
+
+
+    <h3>Elementos clave explicados:</h3>
+    <ul>
+        <li><strong>&lt;input&gt;:</strong> Es el elemento más versátil. Gracias al atributo <code>type</code>, puede transformarse en un campo de texto, una casilla de verificación o un selector de archivos.</li>
+        <li><strong>placeholder:</strong> Proporciona una pista visual al usuario sobre qué información debe escribir dentro del campo.</li>
+        <li><strong>&lt;button type="submit"&gt;:</strong> Es el disparador que procesa y envía toda la información contenida en el formulario hacia el destino configurado.</li>
+    </ul>
+</section>
+
+
+    
 </div>
 
 <footer>
